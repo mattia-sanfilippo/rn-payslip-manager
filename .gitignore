@@ -17,6 +17,8 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+ios/
+android/
 
 # Metro
 .metro-health-check*
@@ -37,3 +39,5 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+
+.eslintcache
