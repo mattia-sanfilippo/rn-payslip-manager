@@ -1,5 +1,25 @@
 import { StyleSheet } from 'react-native-unistyles';
 
+const fonts = {
+    inter: {
+        regular: 'Inter_400Regular',
+        medium: 'Inter_500Medium',
+        bold: 'Inter_700Bold',
+    },
+    encodeSans: {
+        regular: 'EncodeSans_400Regular',
+        medium: 'EncodeSans_500Medium',
+        bold: 'EncodeSans_700Bold',
+    },
+};
+
+const sizes = {
+    small: 12,
+    medium: 16,
+    large: 20,
+    extraLarge: 24,
+};
+
 const lightTheme = {
     colors: {
         primary: '#11181C',
@@ -7,6 +27,8 @@ const lightTheme = {
         background: '#f5f4f0',
         error: '#D32F2F',
     },
+    fonts,
+    sizes,
 };
 
 const darkTheme = {
@@ -16,6 +38,8 @@ const darkTheme = {
         background: '#11181C',
         error: '#D32F2F',
     },
+    fonts,
+    sizes,
 };
 
 const appThemes = {
