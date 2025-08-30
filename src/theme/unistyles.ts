@@ -1,6 +1,20 @@
+import { Platform } from 'react-native';
 import { StyleSheet } from 'react-native-unistyles';
 
-const fonts = {
+const iosFonts = {
+    inter: {
+        regular: 'Inter-Regular',
+        medium: 'Inter-Medium',
+        bold: 'Inter-Bold',
+    },
+    encodeSans: {
+        regular: 'EncodeSans-Regular',
+        medium: 'EncodeSans-Medium',
+        bold: 'EncodeSans-Bold',
+    },
+};
+
+const androidFonts = {
     inter: {
         regular: 'Inter_400Regular',
         medium: 'Inter_500Medium',
@@ -12,6 +26,13 @@ const fonts = {
         bold: 'EncodeSans_700Bold',
     },
 };
+
+
+const fonts = Platform.select({
+    ios: iosFonts,
+    android: androidFonts,
+    default: androidFonts,
+});
 
 const sizes = {
     small: 12,

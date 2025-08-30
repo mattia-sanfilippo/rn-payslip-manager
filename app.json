@@ -36,6 +36,19 @@
           "backgroundColor": "#ffffff"
         }
       ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./node_modules/@expo-google-fonts/inter/400Regular/Inter_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/inter/500Medium/Inter_500Medium.ttf",
+            "./node_modules/@expo-google-fonts/inter/700Bold/Inter_700Bold.ttf",
+            "./node_modules/@expo-google-fonts/encode-sans/400Regular/EncodeSans_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/encode-sans/500Medium/EncodeSans_500Medium.ttf",
+            "./node_modules/@expo-google-fonts/encode-sans/700Bold/EncodeSans_700Bold.ttf"
+          ]
+        }
+      ],
       "react-native-edge-to-edge"
     ],
     "experiments": {
