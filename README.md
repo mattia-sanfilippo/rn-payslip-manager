@@ -33,4 +33,16 @@ The Payslip Manager app allows users to view and download their payslips directl
 The app demonstrates how bundled assets can be downloaded and managed within a React Native (Expo) environment, utilizing hooks and services for efficient file handling, on both iOS and Android platforms.
 The app also showcases PDF rendering capabilities, allowing users to preview their payslips before downloading them to the device storage.
 
-![Demo](/static/demo.mp4)
+## Demo
+
+### List
+
+![List](/static/list.png)
+
+### Details
+
+![Details](/static/details.png)
+
+### Preview
+
+![Preview](/static/preview.png)
