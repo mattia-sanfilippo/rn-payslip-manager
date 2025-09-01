@@ -2,20 +2,11 @@ import { Button, ScreenWrapper, Text } from "@/components";
 import { useDownloadFile } from "@/hooks/useDownloadFile";
 import { DownloadFileService } from "@/services";
 import { useGetPayslip } from "@/state";
-import { PayslipFileType } from "@/types";
-import { formatDateLong } from "@/utils";
+import { formatDateLong, getIconNameByFileType } from "@/utils";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { Alert, View } from "react-native";
 import { StyleSheet, useUnistyles } from "react-native-unistyles";
-
-const getIconName = (fileType: PayslipFileType): keyof typeof Ionicons.glyphMap => {
-    if (fileType === "image") {
-        return "image-outline";
-    }
-
-    return "document-text-outline";
-};
 
 export default function PayslipDetails() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -46,7 +37,7 @@ export default function PayslipDetails() {
     <ScreenWrapper>
       <View style={styles.headerContainer}>
         <Ionicons 
-          name={getIconName(payslip?.file.type)} 
+          name={getIconNameByFileType(payslip?.file.type)} 
           size={36} 
           color={theme.colors.primary}
         />
