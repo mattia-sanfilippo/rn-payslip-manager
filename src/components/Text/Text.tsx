@@ -3,10 +3,11 @@ import { StyleSheet } from "react-native-unistyles";
 
 type TextProps = RNTextProps & {
   variant: "body" | "heading" | "subheading";
+  color?: string;
 };
 
-export const Text = ({ variant, ...props }: TextProps) => {
-  return <RNText {...props} style={[styles.text, styles[variant]]} />;
+export const Text = ({ variant, color, ...props }: TextProps) => {
+  return <RNText {...props} style={[styles.text, styles[variant], { color }]} />;
 };
 
 const styles = StyleSheet.create(theme => ({

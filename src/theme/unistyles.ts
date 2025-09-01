@@ -39,12 +39,14 @@ const sizes = {
     medium: 16,
     large: 20,
     extraLarge: 24,
+    extraExtraLarge: 32,
 };
 
 const lightTheme = {
     colors: {
         primary: '#11181C',
         secondary: '#f5f5f5ff',
+        tertiary: "#ffffff",
         background: '#f5f4f0',
         error: '#D32F2F',
     },
@@ -56,6 +58,7 @@ const darkTheme = {
     colors: {
         primary: '#FFFFFF',
         secondary: '#f5f5f5ff',
+        tertiary: "#ffffff",
         background: '#11181C',
         error: '#D32F2F',
     },
