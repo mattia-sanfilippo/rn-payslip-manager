@@ -21,15 +21,15 @@ export const PayslipIcon = ({ fileType }: PayslipIconProps) => {
 
     return (
         <View style={styles.container}>
-            <Ionicons name={iconName} size={theme.sizes.large} color={theme.colors.primary}/>
+            <Ionicons name={iconName} size={theme.fontSizes.large} color={theme.colors.primary}/>
         </View>
     );
 }
 
 const styles = StyleSheet.create(theme => ({
     container: {
-        padding: 8,
+        padding: theme.spacing.small,
         backgroundColor: theme.colors.tertiary,
-        borderRadius: 16,
+        borderRadius: theme.sizes.large,
     },
 }));

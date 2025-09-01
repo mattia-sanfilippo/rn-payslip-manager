@@ -15,19 +15,19 @@ const styles = StyleSheet.create(theme => ({
     color: theme.colors.primary,
   },
   body: {
-    fontSize: theme.sizes.small,
+    fontSize: theme.fontSizes.small,
     fontFamily: theme.fonts.inter.regular,
   },
   bodyMedium: {
-    fontSize: theme.sizes.medium,
+    fontSize: theme.fontSizes.medium,
     fontFamily: theme.fonts.inter.medium,
   },
   heading: {
-    fontSize: theme.sizes.extraLarge,
+    fontSize: theme.fontSizes.extraLarge,
     fontFamily: theme.fonts.encodeSans.bold,
   },
   subheading: {
-    fontSize: theme.sizes.medium,
+    fontSize: theme.fontSizes.medium,
     fontFamily: theme.fonts.encodeSans.medium,
   },
 }));

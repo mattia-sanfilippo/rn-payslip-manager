@@ -34,10 +34,26 @@ const fonts = Platform.select({
     default: androidFonts,
 });
 
-const sizes = {
+const fontSizes = {
     small: 12,
     medium: 16,
     large: 20,
+    extraLarge: 24,
+    extraExtraLarge: 32,
+};
+
+const sizes = {
+    small: 8,
+    medium: 12,
+    large: 16,
+    extraLarge: 24,
+    extraExtraLarge: 36,
+};
+
+const spacing = {
+    small: 8,
+    medium: 12,
+    large: 16,
     extraLarge: 24,
     extraExtraLarge: 32,
 };
@@ -51,7 +67,9 @@ const lightTheme = {
         error: '#D32F2F',
     },
     fonts,
+    fontSizes,
     sizes,
+    spacing,
 };
 
 const darkTheme = {
@@ -63,7 +81,9 @@ const darkTheme = {
         error: '#D32F2F',
     },
     fonts,
+    fontSizes,
     sizes,
+    spacing,
 };
 
 const appThemes = {

@@ -5,13 +5,14 @@ import { Text } from '../Text';
 type ButtonProps = {
     title: string;
     onPress: () => void;
+    disabled?: boolean;
 }
 
-export const Button = ({ title, onPress }: ButtonProps) => {
+export const Button = ({ title, onPress, disabled }: ButtonProps) => {
     const {theme} = useUnistyles();
 
     return (
-        <TouchableOpacity onPress={onPress} style={styles.container}>
+        <TouchableOpacity onPress={onPress} style={styles.container} disabled={disabled}>
             <Text variant="subheading" color={theme.colors.tertiary}>{title}</Text>
         </TouchableOpacity>
     );
@@ -20,9 +21,9 @@ export const Button = ({ title, onPress }: ButtonProps) => {
 const styles = StyleSheet.create(theme => ({
     container: {
         backgroundColor: theme.colors.primary,
-        borderRadius: 36,
-        paddingHorizontal: 16,
-        paddingVertical: 16,
+        borderRadius: theme.sizes.extraExtraLarge,
+        paddingHorizontal: theme.spacing.large,
+        paddingVertical: theme.spacing.large,
         alignItems: "center",
     },
 }))

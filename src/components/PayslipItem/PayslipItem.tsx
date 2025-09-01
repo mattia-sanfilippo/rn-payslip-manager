@@ -33,17 +33,17 @@ const styles = StyleSheet.create(theme => ({
         backgroundColor: theme.colors.secondary,
         flexDirection: "row",
         alignItems: "center",
-        borderRadius: 8,
-        padding: 16,
-        gap: theme.sizes.small,
+        borderRadius: theme.sizes.small,
+        padding: theme.spacing.large,
+        gap: theme.spacing.small,
     },
     iconContainer: {
-        padding: 8,
+        padding: theme.spacing.small,
         backgroundColor: theme.colors.tertiary,
-        borderRadius: 16,
+        borderRadius: theme.sizes.large,
     },
     detailsContainer: {
-        gap: 8,
+        gap: theme.spacing.small,
     },
     row: {
         flexDirection: "row",

@@ -40,11 +40,11 @@ export default function PayslipList() {
 
 const styles = StyleSheet.create(theme => ({
   container: {
-    borderRadius: 16,
+    borderRadius: theme.sizes.large,
     backgroundColor: theme.colors.tertiary,
-    padding: 16,
+    padding: theme.spacing.large,
   },
   separator: {
-    height: 16,
+    height: theme.spacing.large,
   },
 }));

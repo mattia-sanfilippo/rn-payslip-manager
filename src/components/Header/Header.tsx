@@ -12,7 +12,7 @@ export const Header = ({ icon, title }: HeaderProps) => {
   const { theme } = useUnistyles();
   return (
     <View style={styles.container}>
-      <Ionicons name={icon} size={theme.sizes.extraExtraLarge} color={theme.colors.primary} />
+      <Ionicons name={icon} size={theme.fontSizes.extraExtraLarge} color={theme.colors.primary} />
       <Text variant="heading">{title}</Text>
     </View>
   );
@@ -22,7 +22,7 @@ const styles = StyleSheet.create(theme => ({
   container: {
     flexDirection: "row",
     alignItems: "center",
-    gap: theme.sizes.small,
-    paddingVertical: theme.sizes.small,
+    gap: theme.spacing.small,
+    paddingVertical: theme.spacing.small,
   },
 }));
