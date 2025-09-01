@@ -1,8 +1,8 @@
-# Welcome to your Expo app 👋
+# rn-payslip-manager 📄
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo App to view and download payslips on your mobile device.
 
-## Get started
+## Installation
 
 1. Install dependencies
 
@@ -10,41 +10,27 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Run expo prebuild
 
    ```bash
-   npx expo start
+   npx expo prebuild
    ```
 
-In the output, you'll find options to open the app in a
+3. Start the app on iOS or Android
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   ```bash
+   npm run ios
+   ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+   ```bash
+   npm run android
+   ```
 
-## Get a fresh project
+## How it works
 
-When you're ready, run:
+The Payslip Manager app allows users to view and download their payslips directly on their mobile devices. It provides a user-friendly interface for managing payslip documents, making it easy to keep track of important financial information.
 
-```bash
-npm run reset-project
-```
+The app demonstrates how bundled assets can be downloaded and managed within a React Native (Expo) environment, utilizing hooks and services for efficient file handling, on both iOS and Android platforms.
+The app also showcases PDF rendering capabilities, allowing users to preview their payslips before downloading them to the device storage.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+![Demo](/static/demo.mp4)
