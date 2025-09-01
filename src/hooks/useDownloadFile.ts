@@ -68,7 +68,7 @@ export const useDownloadFile = (): UseDownloadFileReturn => {
     const result = await copyAsset(assetModule, options);
     
     if (result.success) {
-      Alert.alert('Success', 'File downloaded successfully!');
+      Alert.alert('Success', `File downloaded successfully to '${result.uri}'!`);
     } else {
       Alert.alert('Error', result.error || 'Download failed');
     }
